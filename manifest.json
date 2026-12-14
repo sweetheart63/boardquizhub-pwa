@@ -1,7 +1,7 @@
 {
   "name": "BoardQuizHub - Quizzes, Notes & Sample Papers",
   "short_name": "BoardQuizHub",
-  "id": "https://boardquizhub.blogspot.com/",
+  "id": "https://boardquizhub.blogspot.com/?utm_source=pwa",
   "start_url": "https://boardquizhub.blogspot.com/?utm_source=pwa",
   "scope": "https://boardquizhub.blogspot.com/",
   "display": "standalone",
@@ -10,13 +10,13 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiND58nFexxmGFxdx7yClhRzu7ABtgc5NlNI38xFWhkt5wD3-3ucpl9pFYBZ34C2fFYAgJw8WtEBqwBdZ543Jwx1OM-_ZJO9hu0Ht9JBZGqMLIbyHqs6WETMTkWCOD6Dljxvq8i3xHX97N1zJHiRhuA5avBoUxoFEMm_L3sbv32msD9CprXKa_CayL0iprk/w1600/Gemini_Generated_Image_in3zqcin3zqcin3z.png",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiND58nFexxmGFxdx7yClhRzu7ABtgc5NlNI38xFWhkt5wD3-3ucpl9pFYBZ34C2fFYAgJw8WtEBqwBdZ543Jwx1OM-_ZJO9hu0Ht9JBZGqMLIbyHqs6WETMTkWCOD6Dljxvq8i3xHX97N1zJHiRhuA5avBoUxoFEMm_L3sbv32msD9CprXKa_CayL0iprk/w192-h192-c/Gemini_Generated_Image_in3zqcin3zqcin3z.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiND58nFexxmGFxdx7yClhRzu7ABtgc5NlNI38xFWhkt5wD3-3ucpl9pFYBZ34C2fFYAgJw8WtEBqwBdZ543Jwx1OM-_ZJO9hu0Ht9JBZGqMLIbyHqs6WETMTkWCOD6Dljxvq8i3xHX97N1zJHiRhuA5avBoUxoFEMm_L3sbv32msD9CprXKa_CayL0iprk/w1600/Gemini_Generated_Image_in3zqcin3zqcin3z.png",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiND58nFexxmGFxdx7yClhRzu7ABtgc5NlNI38xFWhkt5wD3-3ucpl9pFYBZ34C2fFYAgJw8WtEBqwBdZ543Jwx1OM-_ZJO9hu0Ht9JBZGqMLIbyHqs6WETMTkWCOD6Dljxvq8i3xHX97N1zJHiRhuA5avBoUxoFEMm_L3sbv32msD9CprXKa_CayL0iprk/w512-h512-c/Gemini_Generated_Image_in3zqcin3zqcin3z.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
