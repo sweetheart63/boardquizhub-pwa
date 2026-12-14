@@ -1,0 +1,25 @@
+{
+  "name": "BoardQuizHub - Quizzes, Notes & Sample Papers",
+  "short_name": "BoardQuizHub",
+  "id": "https://boardquizhub.blogspot.com/",
+  "start_url": "https://boardquizhub.blogspot.com/?utm_source=pwa",
+  "scope": "https://boardquizhub.blogspot.com/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://YOUR_BANNER_OR_ICON_URL.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://YOUR_BANNER_OR_ICON_URL.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
