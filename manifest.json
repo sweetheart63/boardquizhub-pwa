@@ -1,13 +1,25 @@
 {
+  "id": "https://boardquizhub.blogspot.com/",
   "name": "BoardQuizHub - Quizzes, Notes & Sample Papers",
   "short_name": "BoardQuizHub",
-  "id": "https://boardquizhub.blogspot.com/?utm_source=pwa",
+  "description": "Free CBSE and UP Board study notes, practice quizzes and sample papers for Classes 6 to 12.",
+  "lang": "en-IN",
+  "dir": "ltr",
   "start_url": "https://boardquizhub.blogspot.com/?utm_source=pwa",
   "scope": "https://boardquizhub.blogspot.com/",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "background_color": "#ffffff",
-  "theme_color": "#1e3a8a",
+  "theme_color": "#0b1437",
   "orientation": "portrait-primary",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiND58nFexxmGFxdx7yClhRzu7ABtgc5NlNI38xFWhkt5wD3-3ucpl9pFYBZ34C2fFYAgJw8WtEBqwBdZ543Jwx1OM-_ZJO9hu0Ht9JBZGqMLIbyHqs6WETMTkWCOD6Dljxvq8i3xHX97N1zJHiRhuA5avBoUxoFEMm_L3sbv32msD9CprXKa_CayL0iprk/w192-h192-c/Gemini_Generated_Image_in3zqcin3zqcin3z.png",
@@ -20,6 +32,44 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quick Quiz",
+      "short_name": "Quiz",
+      "url": "https://boardquizhub.blogspot.com/search/label/Quiz",
+      "icons": [
+        {
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiND58nFexxmGFxdx7yClhRzu7ABtgc5NlNI38xFWhkt5wD3-3ucpl9pFYBZ34C2fFYAgJw8WtEBqwBdZ543Jwx1OM-_ZJO9hu0Ht9JBZGqMLIbyHqs6WETMTkWCOD6Dljxvq8i3xHX97N1zJHiRhuA5avBoUxoFEMm_L3sbv32msD9CprXKa_CayL0iprk/w192-h192-c/Gemini_Generated_Image_in3zqcin3zqcin3z.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Revision Notes",
+      "short_name": "Notes",
+      "url": "https://boardquizhub.blogspot.com/search/label/Notes",
+      "icons": [
+        {
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiND58nFexxmGFxdx7yClhRzu7ABtgc5NlNI38xFWhkt5wD3-3ucpl9pFYBZ34C2fFYAgJw8WtEBqwBdZ543Jwx1OM-_ZJO9hu0Ht9JBZGqMLIbyHqs6WETMTkWCOD6Dljxvq8i3xHX97N1zJHiRhuA5avBoUxoFEMm_L3sbv32msD9CprXKa_CayL0iprk/w192-h192-c/Gemini_Generated_Image_in3zqcin3zqcin3z.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Smart Practice Lab",
+      "short_name": "Practice Lab",
+      "url": "https://boardquizhub.blogspot.com/p/smart-practice-lab.html",
+      "icons": [
+        {
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiND58nFexxmGFxdx7yClhRzu7ABtgc5NlNI38xFWhkt5wD3-3ucpl9pFYBZ34C2fFYAgJw8WtEBqwBdZ543Jwx1OM-_ZJO9hu0Ht9JBZGqMLIbyHqs6WETMTkWCOD6Dljxvq8i3xHX97N1zJHiRhuA5avBoUxoFEMm_L3sbv32msD9CprXKa_CayL0iprk/w192-h192-c/Gemini_Generated_Image_in3zqcin3zqcin3z.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }
